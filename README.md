@@ -24,7 +24,7 @@ One command, for Claude Code, Antigravity, Gemini CLI and other
 agents that read the open Agent Skills format:
 
 ```bash
-npx skills add rklghhfg-bot/ricks-clip-skill
+npx skills add jit286/ricks-clip-skill
 ```
 
 ### Claude
@@ -32,7 +32,7 @@ npx skills add rklghhfg-bot/ricks-clip-skill
 Claude Code (personal, all projects):
 
 ```bash
-git clone https://github.com/rklghhfg-bot/ricks-clip-skill.git ~/.claude/skills/ricks-clip-skill
+git clone https://github.com/jit286/ricks-clip-skill.git ~/.claude/skills/ricks-clip-skill
 ```
 
 Or inside one project: clone into `.claude/skills/ricks-clip-skill` instead.
@@ -49,13 +49,13 @@ upload the ZIP (code execution must be on in
 Workspace (this project only):
 
 ```bash
-git clone https://github.com/rklghhfg-bot/ricks-clip-skill.git .agents/skills/ricks-clip-skill
+git clone https://github.com/jit286/ricks-clip-skill.git .agents/skills/ricks-clip-skill
 ```
 
 Global (all projects):
 
 ```bash
-git clone https://github.com/rklghhfg-bot/ricks-clip-skill.git ~/.gemini/config/skills/ricks-clip-skill
+git clone https://github.com/jit286/ricks-clip-skill.git ~/.gemini/config/skills/ricks-clip-skill
 ```
 
 Then invoke it with `/ricks-clip-skill` or just describe the task and
@@ -66,7 +66,7 @@ Antigravity picks it up.
 Gemini CLI:
 
 ```bash
-gemini skills install https://github.com/rklghhfg-bot/ricks-clip-skill.git
+gemini skills install https://github.com/jit286/ricks-clip-skill.git
 ```
 
 Then run `/skills reload` and `/skills list` inside Gemini CLI to
