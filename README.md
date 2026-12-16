@@ -18,6 +18,65 @@ by Ricks Clips. Make original stories; do not copy another
 creator's scripts or videos. Bundled third-party assets keep their
 own licences (see `models/LICENSES.md` and `fonts/`).
 
+## Install
+
+One command, for Claude Code, Antigravity, Gemini CLI and other
+agents that read the open Agent Skills format:
+
+```bash
+npx skills add rklghhfg-bot/ricks-clip-skill
+```
+
+### Claude
+
+Claude Code (personal, all projects):
+
+```bash
+git clone https://github.com/rklghhfg-bot/ricks-clip-skill.git ~/.claude/skills/ricks-clip-skill
+```
+
+Or inside one project: clone into `.claude/skills/ricks-clip-skill` instead.
+Then type `/skills` in Claude Code to check it loaded.
+
+Claude app (claude.ai / desktop): download this repo as a ZIP
+(**Code → Download ZIP** on GitHub), then in Claude go to
+**Customize → Skills → + → Create skill → Upload a skill** and
+upload the ZIP (code execution must be on in
+**Settings → Capabilities**).
+
+### Google Antigravity
+
+Workspace (this project only):
+
+```bash
+git clone https://github.com/rklghhfg-bot/ricks-clip-skill.git .agents/skills/ricks-clip-skill
+```
+
+Global (all projects):
+
+```bash
+git clone https://github.com/rklghhfg-bot/ricks-clip-skill.git ~/.gemini/config/skills/ricks-clip-skill
+```
+
+Then invoke it with `/ricks-clip-skill` or just describe the task and
+Antigravity picks it up.
+
+### Gemini
+
+Gemini CLI:
+
+```bash
+gemini skills install https://github.com/rklghhfg-bot/ricks-clip-skill.git
+```
+
+Then run `/skills reload` and `/skills list` inside Gemini CLI to
+confirm it loaded. Add `--scope workspace` to install for the
+current project only.
+
+Gemini app / AI Studio chat: download this repo as a ZIP
+(**Code → Download ZIP** on GitHub), upload the ZIP in the chat and
+say "skill attached", then describe your task.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
