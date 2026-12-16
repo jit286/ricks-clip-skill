@@ -20,6 +20,17 @@ own licences (see `models/LICENSES.md` and `fonts/`).
 
 ## Install
 
+**Small download packages** (for Skills Manager upload, or when the
+agent workspace has little free space):
+
+- [ricks-clip-skill-core.zip — 158 KB](https://github.com/jit286/ricks-clip-skill/releases/download/v1.0/ricks-clip-skill-core.zip)
+  — SKILL.md + kit + tools + guides + example scenes
+- [ricks-clip-skill-lite.zip — 803 KB](https://github.com/jit286/ricks-clip-skill/releases/download/v1.0/ricks-clip-skill-lite.zip)
+  — core plus character assets and the bundled model
+
+The full repository is 4.6 MB including reference sheets and sample
+audio.
+
 One command, for Claude Code, Antigravity, Gemini CLI and other
 agents that read the open Agent Skills format:
 
