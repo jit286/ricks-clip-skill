@@ -88,6 +88,38 @@ Gemini app / AI Studio chat: download this repo as a ZIP
 (**Code → Download ZIP** on GitHub), upload the ZIP in the chat and
 say "skill attached", then describe your task.
 
+### If Gemini says the workspace is out of space
+
+The full repository is 4.6 MB and even the core package needs
+about 532 KB unpacked. If Gemini reports only a few hundred KB
+free, do not keep retrying smaller downloads — rendering video
+needs far more space than installing. Instead:
+
+1. Ask Gemini to list the largest files in its workspace, delete
+   temporary files, caches, old render outputs and old downloads
+   (not installed skills or project files), and report how much
+   space is free after cleanup. Aim for at least 100 MB free.
+2. Then install the
+   [core package (158 KB ZIP)](https://github.com/jit286/ricks-clip-skill/releases/download/v1.0/ricks-clip-skill-core.zip),
+   or upload that ZIP directly in the **Skills Manager** UI, which
+   bypasses the workspace disk limit.
+
+Ready-to-paste message for Gemini:
+
+```text
+Your workspace is out of space. First clean it up:
+1. List the largest files and folders in the workspace.
+2. Delete temporary files, caches, old render outputs and old
+   downloads that are not needed anymore. Do not delete installed
+   skills or my project files without telling me.
+3. Free at least 100 MB if possible, and tell me how much space
+   is free after cleanup.
+Then install this skill:
+https://github.com/jit286/ricks-clip-skill/releases/download/v1.0/ricks-clip-skill-core.zip
+Install the complete package with SKILL.md, kit/, tools/ and
+guide/ intact, and confirm when it is installed.
+```
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
